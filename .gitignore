@@ -1,0 +1,22 @@
+node_modules/
+.next/
+/out/
+/build/
+.vercel/
+coverage/
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+
+# Python enrichment
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+/startups_enriched.csv
+
+# OS files
+.DS_Store
+Thumbs.db

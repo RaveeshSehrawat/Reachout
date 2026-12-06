@@ -1,0 +1,8 @@
+[
+{"name":"Harshil Mathur","role":"Co-founder & CEO","company":"Razorpay","domain":"razorpay.com","sector":"fintech","city":"Bengaluru","edu":["IIT Roorkee"],"skills":["payments","backend","apis"],"note":"Payments infrastructure for Indian businesses","source":"https://razorpay.com"},
+{"name":"Shashank Kumar","role":"Co-founder & MD","company":"Razorpay","domain":"razorpay.com","sector":"fintech","city":"Bengaluru","edu":["IIT Roorkee"],"skills":["payments","product","engineering"],"note":"Payments infrastructure for Indian businesses","source":"https://razorpay.com"},
+{"name":"Vidit Aatrey","role":"Co-founder & CEO","company":"Meesho","domain":"meesho.com","sector":"ecommerce","city":"Bengaluru","edu":["IIT Delhi"],"skills":["marketplaces","growth","operations"],"note":"Social commerce for small sellers","source":"https://meesho.com"},
+{"name":"Sanjeev Barnwal","role":"Co-founder & CTO","company":"Meesho","domain":"meesho.com","sector":"ecommerce","city":"Bengaluru","edu":["IIT Delhi"],"skills":["backend","machine learning","python"],"note":"Social commerce for small sellers","source":"https://meesho.com"},
+{"name":"Aadit Palicha","role":"Co-founder & CEO","company":"Zepto","domain":"zeptonow.com","sector":"quick commerce","city":"Mumbai","edu":["Stanford"],"skills":["operations","logistics","growth"],"note":"10-minute grocery delivery","source":"https://zeptonow.com"},
+{"name":"Lalit Keshre","role":"Co-founder & CEO","company":"Groww","domain":"groww.in","sector":"fintech","city":"Bengaluru","edu":["IIT Guwahati"],"skills":["product","investing","growth"],"note":"Investing platform for retail users","source":"https://groww.in"}
+]
